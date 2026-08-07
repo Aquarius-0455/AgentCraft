@@ -2,6 +2,8 @@
 
 轻量级多模型 AI Agent 工作台，基于 **React 19 + Node.js + Vercel AI SDK** 构建。
 
+![AgentCraft Preview](./sleg.png)
+
 零数据库依赖，开箱即用。支持 DeepSeek R1/V3、GPT-4o、Claude 3.5/3.7、Gemini、通义千问、Kimi 及本地 Ollama 模型。
 
 ---
