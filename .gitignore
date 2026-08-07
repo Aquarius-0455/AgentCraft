@@ -1,0 +1,22 @@
+node_modules/
+dist/
+.env
+*.local
+
+# 数据文件（含 API Key 的配置绝对不提交到 GitHub）
+server/data/models.json
+server/data/sessions.json
+server/data/messages/
+server/data/memory/
+
+# 日志
+*.log
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
